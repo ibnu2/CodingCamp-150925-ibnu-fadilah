@@ -1,0 +1,91 @@
+body {
+  background-color: #111;
+  color: #00ffcc;
+  font-family: "Courier New", monospace;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  background: #222;
+  padding: 20px;
+  border: 3px solid #ff00cc;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #ff00cc, 0 0 40px #00ffff;
+  width: 400px;
+}
+
+h1 {
+  text-align: center;
+  color: #ffcc00;
+  text-shadow: 0 0 5px #ffcc00, 0 0 10px #ff00ff;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, button {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+input[type="text"] {
+  background: #000;
+  color: #0f0;
+}
+
+input[type="datetime-local"] {
+  background: #000;
+  color: #ffcc00;
+}
+
+button {
+  background: #ff00cc;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00ffff;
+  color: #000;
+}
+
+#todo-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+#todo-list li {
+  background: #333;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-left: 5px solid #ff00cc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+}
+
+#todo-list li.done {
+  text-decoration: line-through;
+  color: #888;
+  border-left: 5px solid #0f0;
+}
+
+button.edit-btn {
+  background: #ffcc00;
+  color: #000;
+  margin-left: 5px;
+}
